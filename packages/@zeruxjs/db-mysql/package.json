@@ -22,7 +22,7 @@
   "dependencies": {
     "@zeruxjs/db": "0.0.4",
     "@zeruxjs/db-sql-core": "0.0.4",
-    "mysql2": "^3.24.6"
+    "mysql2": "^3.25.0"
   },
   "keywords": [
     "Helper for @zerux/db for MySQL Database."

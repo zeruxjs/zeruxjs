@@ -21,8 +21,8 @@
     "test": "npm run build && node --experimental-strip-types --test test/*.test.ts"
   },
   "dependencies": {
-    "@types/amqplib": "^0.10.7",
-    "amqplib": "^2.2.1"
+    "@types/amqplib": "^2.2.1",
+    "amqplib": "^2.4.3"
   },
   "license": "(MIT OR Apache-2.0)",
   "files": [
