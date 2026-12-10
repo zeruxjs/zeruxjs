@@ -40,7 +40,7 @@
   },
   "dependencies": {
     "@zeruxjs/security": "0.0.4",
-    "marked": "^18.2.0"
+    "marked": "^18.4.0"
   },
   "files": [
     "dist/",
