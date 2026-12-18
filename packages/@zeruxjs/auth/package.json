@@ -36,7 +36,7 @@
     "typescript": "^5.9.3"
   },
   "optionalDependencies": {
-    "@simplewebauthn/server": "14.1.0",
+    "@simplewebauthn/server": "14.2.0",
     "@zeruxjs/security": "0.0.4"
   }
 }
