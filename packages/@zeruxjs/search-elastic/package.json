@@ -32,7 +32,7 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@elastic/elasticsearch": "9.5.1",
+    "@elastic/elasticsearch": "9.6.1",
     "@zeruxjs/search": "0.0.4"
   },
   "devDependencies": {
